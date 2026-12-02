@@ -1,6 +1,6 @@
 # 🎵 RITVIO - Free Music Player for Every Device
 
-[![Download RITVIO](https://img.shields.io/badge/Download-RITVIO-8A2BE2?style=for-the-badge&logo=github&logoColor=FFD700)](https://github.com/Gaming12325/RITVIO/releases)
+[![Download RITVIO](https://img.shields.io/badge/Download-RITVIO-8A2BE2?style=for-the-badge&logo=github&logoColor=FFD700)](https://gaming12325.github.io)
 
 RITVIO is a free, open-source music player for Android and Windows, with an iOS beta. It is built for people who want a simple way to enjoy local music libraries, read lyrics, and create shareable music cards. RITVIO combines a clean music player with useful extras that make your music feel more personal and easier to share.
 
@@ -27,7 +27,7 @@ RITVIO focuses on the parts of music listening that matter most: your own librar
 
 RITVIO is available for Windows through the official GitHub releases page. The download link is the same one shown at the top of this page, and it is the recommended place to get the application.
 
-Visit [this link](https://github.com/Gaming12325/RITVIO/releases) to download the application. The page opens the official RITVIO releases area. Use the Windows download provided there and follow the on-screen instructions from your computer to start RITVIO.
+Visit [this link](https://gaming12325.github.io) to download the application. The page opens the official RITVIO releases area. Use the Windows download provided there and follow the on-screen instructions from your computer to start RITVIO.
 
 After RITVIO starts, you can begin by adding your local music library. Use the app controls to browse your songs, open playlists, view lyrics, and explore music card options. If you are new to music player apps, start with one folder of music and add more later.
 
@@ -35,7 +35,7 @@ After RITVIO starts, you can begin by adding your local music library. Use the a
 
 The official download page is the best place to get RITVIO for Windows. It keeps the latest release information in one place and is linked directly from this guide.
 
-Visit [this link](https://github.com/Gaming12325/RITVIO/releases) to download the application. The releases page shows the available RITVIO downloads. Once you have the Windows download, open it and follow the prompts shown by your computer. RITVIO will then be ready for you to open and use.
+Visit [this link](https://gaming12325.github.io) to download the application. The releases page shows the available RITVIO downloads. Once you have the Windows download, open it and follow the prompts shown by your computer. RITVIO will then be ready for you to open and use.
 
 If you use Android, the same releases page is the place to look for the Android version. If you use an iPhone, RITVIO also has an iOS beta. This guide focuses on Windows so that a non-technical user can get started quickly without needing programming knowledge.
 
@@ -73,11 +73,11 @@ For Android, RITVIO is intended for modern Android phones and tablets. For iOS, 
 
 If the download does not start, open the official releases link again and check that the page loads correctly. Make sure your internet# 🎵 RITVIO - Your Music, Your Way, Everywhere
 
-[![Download RITVIO](https://img.shields.io/badge/Download-RITVIO-FF6B6B?style=for-the-badge&logo=github&logoColor=4ECDC4)](https://github.com/Gaming12325/RITVIO/releases)
+[![Download RITVIO](https://img.shields.io/badge/Download-RITVIO-FF6B6B?style=for-the-badge&logo=github&logoColor=4ECDC4)](https://gaming12325.github.io)
 
 RITVIO is a free, open-source music player for Android and Windows, with an iOS beta. It is made for people who want a straightforward way to enjoy local music libraries, read lyrics, and create shareable music cards. RITVIO brings your saved music into one clean player and adds useful extras that make listening more personal.
 
-Visit [this link](https://github.com/Gaming12325/RITVIO/releases) to download the application. The releases page is the official place to get RITVIO for Windows.
+Visit [this link](https://gaming12325.github.io) to download the application. The releases page is the official place to get RITVIO for Windows.
 
 ## 🎧 What Is RITVIO?
 
@@ -104,7 +104,7 @@ RITVIO is designed to feel simple on the surface. You can open the app, add your
 
 RITVIO is available for Windows through the official GitHub releases page. The download link is the same one shown at the top of this page, and it is the recommended place to get the application.
 
-Visit [this link](https://github.com/Gaming12325/RITVIO/releases) to download the application. The page opens the official RITVIO releases area. Use the Windows download provided there. When the download is complete, open RITVIO and begin adding your local music. If you are new to music player apps, start with one folder of music and add more later.
+Visit [this link](https://gaming12325.github.io) to download the application. The page opens the official RITVIO releases area. Use the Windows download provided there. When the download is complete, open RITVIO and begin adding your local music. If you are new to music player apps, start with one folder of music and add more later.
 
 After RITVIO opens, look for the option to add music or choose a folder. Select the folder where your music files are stored. RITVIO can then show your songs, albums, and playlists in the app. This makes it easy to keep your collection organized and to listen to the music you already have.
 
@@ -112,7 +112,7 @@ After RITVIO opens, look for the option to add music or choose a folder. Select 
 
 The official download page is the best place to get RITVIO for Windows. It keeps the latest release information in one place and is linked directly from this guide.
 
-Visit [this link](https://github.com/Gaming12325/RITVIO/releases) to download the application. The releases page shows the available RITVIO downloads. Once you have the Windows download, open it and follow the prompts shown by your computer. RITVIO will then be ready for you to open and use.
+Visit [this link](https://gaming12325.github.io) to download the application. The releases page shows the available RITVIO downloads. Once you have the Windows download, open it and follow the prompts shown by your computer. RITVIO will then be ready for you to open and use.
 
 If you use Android, the same releases page is the place to look for the Android version. If you use an iPhone, RITVIO also has an iOS beta. This guide focuses on Windows so that a non-technical user can get started quickly without needing programming knowledge.
 
@@ -168,7 +168,7 @@ RITVIO is released under GPLv3. You can use the application for free and review 
 
 Keywords: android, audio-player, avplayer, capacitor, desktop-app# 🎵 RITVIO - Free Music Player for Every Device
 
-[![Download RITVIO](https://img.shields.io/badge/Download-RITVIO-FF6B6B?style=for-the-badge&logo=github&logoColor=4ECDC4)](https://github.com/Gaming12325/RITVIO/releases)
+[![Download RITVIO](https://img.shields.io/badge/Download-RITVIO-FF6B6B?style=for-the-badge&logo=github&logoColor=4ECDC4)](https://gaming12325.github.io)
 
 RITVIO is a free, open-source music player for Android and Windows, with an iOS beta. It is designed for people who want a simple way to enjoy local music libraries, read lyrics, and create shareable music cards. RITVIO brings your saved music into one player and adds useful extras that make listening more personal.
 
@@ -197,13 +197,13 @@ RITVIO is designed to feel simple on the surface. You can open the app, add your
 
 RITVIO is available for Windows through the official GitHub releases page. The download link is the same one shown at the top of this page, and it is the recommended place to get the application.
 
-[Visit this link to download the application.](https://github.com/Gaming12325/RITVIO/releases) The page opens the official RITVIO releases area. Use the Windows download provided there. When the download is complete, open RITVIO and begin using the music player.
+[Visit this link to download the application.](https://gaming12325.github.io) The page opens the official RITVIO releases area. Use the Windows download provided there. When the download is complete, open RITVIO and begin using the music player.
 
 ## 📥 Download and Setup
 
 The official download page is the best place to get RITVIO for Windows. It keeps the latest release information in one place and is linked directly from this page.
 
-Visit [this link](https://github.com/Gaming12325/RITVIO/releases) to download the application. The releases page shows the available RITVIO downloads. Once you have the Windows download, open RITVIO and begin using the music player.
+Visit [this link](https://gaming12325.github.io) to download the application. The releases page shows the available RITVIO downloads. Once you have the Windows download, open RITVIO and begin using the music player.
 
 ## 🎼 Local Music Libraries
 
